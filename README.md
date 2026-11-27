@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Fitmeya
 
 ## Project Overview
@@ -141,3 +142,6 @@ the contact-list request only when the backend is in development mode.
 
 The three-page frontend, contact API, and PostgreSQL schema are in place.
 Review the requirements in `docs/requirements.md` before extending the project.
+=======
+# Fitmeya
+>>>>>>> 8d756ee12db8be882dacc643476a8c19d8d177b8
